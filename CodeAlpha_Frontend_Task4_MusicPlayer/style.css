@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+body {
+  height: 100vh;
+  overflow: hidden;
+}
+
+.bg {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: url("images/bg.jpg") center/cover no-repeat;
+  filter: blur(6px);
+  z-index: -1;
+}
+
+
+.music-form {
+  width: 360px;
+  background: rgba(255,255,255,0.95);
+  margin: auto;
+  margin-top: 80px;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 40px black;
+  animation: pop 1.5s;
+}
+
+.music-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #4f46e5;
+}
+
+label {
+  font-weight: bold;
+  margin-top: 15px;
+  display: block;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  margin-top: 6px;
+}
+
+input[type="range"] {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.controls {
+  text-align: center;
+  margin-top: 25px;
+}
+
+.controls button {
+  font-size: 26px;
+  margin: 10px;
+  padding: 14px 18px;
+  border: none;
+  border-radius: 50%;
+  background: #4f46e5;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.controls button:hover {
+  transform: scale(1.2);
+  background: #4338ca;
+}
+
+/* ANIMATION */
+@keyframes pop {
+  from {
+    transform: scale(0.7);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

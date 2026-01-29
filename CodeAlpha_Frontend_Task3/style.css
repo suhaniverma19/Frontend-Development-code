@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+  scroll-behavior: smooth;
+}
+
+header {
+  position: fixed;
+  width: 100%;
+  background: #4f46e5;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 18px 60px;
+  z-index: 1000;
+}
+
+header a {
+  color: white;
+  margin-left: 25px;
+  text-decoration: none;
+}
+
+.home {
+  height: 100vh;
+  background: url("images/bg.jpg") center/cover no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+}
+
+.home-text {
+  position: relative;
+  color: white;
+  text-align: center;
+  animation: fadeIn 2s;
+}
+
+.form-section {
+  padding: 110px 0;
+  text-align: center;
+  background: #f4f6f8;
+}
+
+.form-section h2 {
+  margin-bottom: 25px;
+}
+
+.form-box {
+  width: 70%;
+  background: white;
+  margin: auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px #ccc;
+  text-align: left;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: #f9fafb;
+}
+
+textarea {
+  height: 110px;
+}
+
+footer {
+  background: #4f46e5;
+  color: white;
+  text-align: center;
+  padding: 22px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
